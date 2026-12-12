@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "router-for-claude",
+  "owner": {
+    "name": "antwllm"
+  },
+  "metadata": {
+    "description": "Router for Claude : run several Claude Desktop instances, one per account, with sign-ins and claude:// links sent to the right one."
+  },
+  "plugins": [
+    {
+      "name": "router-for-claude",
+      "description": "Install, update and use Router for Claude from Claude Code : install the app, create and manage Claude Desktop instances.",
+      "source": "./plugin",
+      "category": "productivity",
+      "homepage": "https://github.com/antwllm/router-for-claude"
+    }
+  ]
+}
