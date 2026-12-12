@@ -7,6 +7,10 @@ Run several Claude Desktop instances side by side, one per account, and make sur
 <code>claude://</code> link lands in the right one.
 </p>
 
+<p align="center"><a href="https://antwllm.github.io/router-for-claude/">Website</a> · <a href="https://github.com/antwllm/router-for-claude/releases/latest">Download</a></p>
+
+<p align="center"><img src="docs/images/screen-manager.png" width="640" alt="The Router for Claude window with four Claude instances"></p>
+
 > Router for Claude is a free, independent tool. It is not made, endorsed or supported by Anthropic.
 > Claude is a trademark of Anthropic, PBC.
 
