@@ -1,6 +1,6 @@
 {
   "name": "router-for-claude",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Install, update and use Router for Claude : run several Claude Desktop instances, one per account, with sign-ins and claude:// links sent to the right one. Not affiliated with Anthropic.",
   "author": {
     "name": "antwllm"

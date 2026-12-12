@@ -218,8 +218,8 @@
         <h3>Download <span class="tag">Simplest</span></h3>
         <p>Get the DMG from the <a href="https://github.com/antwllm/router-for-claude/releases/latest">latest
           release</a>, open it and drag the app to Applications.</p>
-        <p class="fine">The first time, macOS may warn that it cannot check the developer : right-click the app,
-          choose Open, then confirm.</p>
+        <p class="fine">Not notarized by Apple yet : the first time, macOS says it could not verify the app. Click
+          Done, then open System Settings › Privacy &amp; Security and click <strong>Open Anyway</strong>. Only once.</p>
       </div>
       <div class="card">
         <h3>Homebrew</h3>
@@ -257,6 +257,14 @@ brew install --cask router-for-claude</pre>
       <summary>Does it send anything anywhere?</summary>
       <p>It only asks GitHub for the latest version, at launch and every 6 hours. No account, no tracking. Its log
         never records link contents, which can hold sign-in tokens.</p>
+    </details>
+    <details>
+      <summary>macOS says it "could not verify" the app. Is it safe?</summary>
+      <p>The app is not notarized by Apple yet, so macOS cannot check it and blocks the first launch. Click
+        <strong>Done</strong> (not Move to Bin), open <strong>System Settings › Privacy &amp; Security</strong>, scroll
+        down to the line about Router for Claude and click <strong>Open Anyway</strong>, then confirm. You only do this
+        once : updates installed from the menu do not ask again, and they are checked against the project's signing key
+        before they replace the app. Notarization is planned.</p>
     </details>
     <details>
       <summary>Is there a Windows version?</summary>

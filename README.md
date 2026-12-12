@@ -76,8 +76,12 @@ instances for you ("make me a Claude instance for client A, with a terminal comm
 ### Download
 
 Get `Router-for-Claude-<version>.dmg` from the [releases](https://github.com/antwllm/router-for-claude/releases), open
-it and drag the app to Applications. Builds that are not notarized yet trigger a macOS warning on first open :
-right-click the app, choose Open, then confirm.
+it and drag the app to Applications.
+
+**First launch.** The app is not notarized by Apple yet, so the first time macOS says it "could not verify" it.
+Click **Done** (not Move to Bin), open **System Settings › Privacy & Security**, scroll down to the line about
+Router for Claude and click **Open Anyway**, then confirm. Only once : updates from the menu do not ask again. The
+same applies to a Homebrew install. (Right-click › Open no longer works for this since macOS 15.)
 
 **Updates.** Router for Claude checks for a new version at launch and every 6 hours. When there is one, the menu
 shows "Update to version X.Y.Z…" ; "Check for Updates…" (menu or Settings) checks right away. The update downloads

@@ -65,8 +65,10 @@ Use the first that applies, unless the user asked for another :
    open -a "Router for Claude"
    ```
 
-   Never remove quarantine attributes or change Gatekeeper settings. If macOS blocks the app, tell the user to
-   right-click it in Applications and choose Open.
+   Never remove quarantine attributes or change Gatekeeper settings. The app is not notarized yet : on first open,
+   macOS says it "could not verify" it. Tell the user to click Done (not Move to Bin), open System Settings › Privacy
+   & Security, click Open Anyway next to Router for Claude, and confirm. Right-click › Open no longer works for this
+   since macOS 15. It is needed once : updates from the menu do not ask again.
 
 ## 3. Check it works
 
