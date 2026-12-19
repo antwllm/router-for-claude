@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.1
+
+- Signed with a Developer ID and notarized by Apple : macOS opens a downloaded copy without the "could not verify"
+  warning, and Open Anyway is no longer needed. From this version on, an update is only accepted if it is signed by
+  the same developer.
+
 ## 1.3.0
 
 - New home : downloads, updates, the Homebrew cask and the Claude Code plugin now come from

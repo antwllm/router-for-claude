@@ -65,10 +65,10 @@ Use the first that applies, unless the user asked for another :
    open -a "Router for Claude"
    ```
 
-   Never remove quarantine attributes or change Gatekeeper settings. The app is not notarized yet : on first open,
-   macOS says it "could not verify" it. Tell the user to click Done (not Move to Bin), open System Settings › Privacy
-   & Security, click Open Anyway next to Router for Claude, and confirm. Right-click › Open no longer works for this
-   since macOS 15. It is needed once : updates from the menu do not ask again.
+   Never remove quarantine attributes or change Gatekeeper settings. Since 1.3.1 the app is notarized : on first
+   open macOS only asks the user to confirm. If it says it "could not verify" the app (version 1.3.0 or older), tell
+   the user to click Done (not Move to Bin), open System Settings › Privacy & Security, click Open Anyway next to
+   Router for Claude, and confirm.
 
 ## 3. Check it works
 
